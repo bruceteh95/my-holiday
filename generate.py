@@ -1,4 +1,4 @@
-"""生成马来西亚假期资料 dist/MY.json（喵喵笔记本的日历读这个文件）。
+"""生成马来西亚假期资料 dist/MY.json。
 
 公共假期来自 vacanza/holidays 库，再按 data/manual.json 加上 / 去掉你自己的更正，
 学校假期全部来自 data/manual.json。中文名查 data/names_zh.json。
@@ -16,7 +16,7 @@ from pathlib import Path
 import holidays
 
 ROOT = Path(__file__).parent
-STATES = {  # 库的州代码 → 喵喵笔记本用的代码和中文名
+STATES = {  # 库的州代码 → 常用缩写和中文名
     "01": ("JHR", "柔佛"), "02": ("KDH", "吉打"), "03": ("KTN", "吉兰丹"), "04": ("MLK", "马六甲"),
     "05": ("NSN", "森美兰"), "06": ("PHG", "彭亨"), "07": ("PNG", "槟城"), "08": ("PRK", "霹雳"),
     "09": ("PLS", "玻璃市"), "10": ("SGR", "雪兰莪"), "11": ("TRG", "登嘉楼"), "12": ("SBH", "沙巴"),
