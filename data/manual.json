@@ -1,0 +1,187 @@
+{
+ "_说明": "你自己维护的部分。add：库里没有、要加上的假期；remove：库里错的、要去掉的（不写 name 就是那天全部去掉，不写 states 就是全国）；school：学校假期，每年 A、B 两组；schoolGroupA：属于 A 组的州。",
+ "schoolGroupA": [
+  "KDH",
+  "KTN",
+  "TRG"
+ ],
+ "add": [
+  {
+   "date": "2026-02-01",
+   "name": "大宝森节",
+   "local": "Thaipusam",
+   "states": [
+    "KDH"
+   ]
+  },
+  {
+   "date": "2026-02-02",
+   "name": "大宝森节补假",
+   "local": "Thaipusam (ganti)",
+   "states": [
+    "KDH"
+   ]
+  },
+  {
+   "date": "2026-02-19",
+   "name": "斋戒月首日",
+   "local": "Awal Ramadan",
+   "states": [
+    "MLK"
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "name": "开斋节假期",
+   "local": "Cuti Hari Raya Aidilfitri",
+   "states": [
+    "KTN",
+    "TRG"
+   ]
+  },
+  {
+   "date": "2026-03-23",
+   "name": "开斋节补假",
+   "local": "Hari Raya Aidilfitri (ganti)",
+   "states": [
+    "KDH"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "name": "雪兰莪苏丹登基 25 周年",
+   "local": "Jubli Perak Sultan Selangor",
+   "states": [
+    "SGR"
+   ]
+  }
+ ],
+ "remove": [
+  {
+   "date": "2026-05-03",
+   "name": "劳动节补假",
+   "states": [
+    "KDH"
+   ],
+   "_为什么": "吉打 2025 年起周末改成星期六、日，库还按星期五、六算补假"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "圣诞节补假",
+   "states": [
+    "KDH"
+   ],
+   "_为什么": "吉打 2025 年起周末改成星期六、日，库还按星期五、六算补假"
+  }
+ ],
+ "school": {
+  "2026": {
+   "A": [
+    {
+     "start": "2026-03-21",
+     "end": "2026-03-29",
+     "name": "第一学期假期",
+     "local": "Cuti Penggal 1"
+    },
+    {
+     "start": "2026-05-23",
+     "end": "2026-06-07",
+     "name": "年中假期",
+     "local": "Cuti Pertengahan Tahun"
+    },
+    {
+     "start": "2026-08-29",
+     "end": "2026-09-06",
+     "name": "第二学期假期",
+     "local": "Cuti Penggal 2"
+    },
+    {
+     "start": "2026-12-05",
+     "end": "2026-12-31",
+     "name": "年终假期",
+     "local": "Cuti Akhir Persekolahan"
+    }
+   ],
+   "B": [
+    {
+     "start": "2026-03-21",
+     "end": "2026-03-29",
+     "name": "第一学期假期",
+     "local": "Cuti Penggal 1"
+    },
+    {
+     "start": "2026-05-23",
+     "end": "2026-06-07",
+     "name": "年中假期",
+     "local": "Cuti Pertengahan Tahun"
+    },
+    {
+     "start": "2026-08-29",
+     "end": "2026-09-06",
+     "name": "第二学期假期",
+     "local": "Cuti Penggal 2"
+    },
+    {
+     "start": "2026-12-05",
+     "end": "2026-12-31",
+     "name": "年终假期",
+     "local": "Cuti Akhir Persekolahan"
+    }
+   ]
+  },
+  "2027": {
+   "A": [
+    {
+     "start": "2027-03-05",
+     "end": "2027-03-13",
+     "name": "第一学期假期",
+     "local": "Cuti Penggal 1"
+    },
+    {
+     "start": "2027-05-21",
+     "end": "2027-06-05",
+     "name": "年中假期",
+     "local": "Cuti Pertengahan Tahun"
+    },
+    {
+     "start": "2027-08-27",
+     "end": "2027-09-04",
+     "name": "第二学期假期",
+     "local": "Cuti Penggal 2"
+    },
+    {
+     "start": "2027-12-03",
+     "end": "2027-12-31",
+     "name": "年终假期",
+     "local": "Cuti Akhir Persekolahan"
+    }
+   ],
+   "B": [
+    {
+     "start": "2027-03-06",
+     "end": "2027-03-14",
+     "name": "第一学期假期",
+     "local": "Cuti Penggal 1"
+    },
+    {
+     "start": "2027-05-22",
+     "end": "2027-06-06",
+     "name": "年中假期",
+     "local": "Cuti Pertengahan Tahun"
+    },
+    {
+     "start": "2027-08-28",
+     "end": "2027-09-05",
+     "name": "第二学期假期",
+     "local": "Cuti Penggal 2"
+    },
+    {
+     "start": "2027-12-04",
+     "end": "2027-12-31",
+     "name": "年终假期",
+     "local": "Cuti Akhir Persekolahan"
+    }
+   ]
+  }
+ }
+}
