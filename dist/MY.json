@@ -1405,6 +1405,15 @@
   },
   {
    "date": "2027-06-01",
+   "name": "丰收节补假",
+   "local": "Pesta Kaamatan (ganti)",
+   "states": [
+    "LBN",
+    "SBH"
+   ]
+  },
+  {
+   "date": "2027-06-01",
    "name": "达雅丰收节",
    "local": "Perayaan Hari Gawai Dayak",
    "states": [
@@ -1430,6 +1439,26 @@
    "name": "最高元首诞辰",
    "local": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong",
    "states": "*"
+  },
+  {
+   "date": "2027-06-08",
+   "name": "伊斯兰新年补假",
+   "local": "Awal Muharram (ganti)",
+   "states": [
+    "JHR",
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "SWK"
+   ]
   },
   {
    "date": "2027-06-20",
@@ -2301,5 +2330,5 @@
   }
  ],
  "source": "vacanza/holidays 0.110 + data/manual.json",
- "generated": "2026-12-13"
+ "generated": "2026-12-28"
 }

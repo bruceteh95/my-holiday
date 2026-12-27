@@ -17,6 +17,8 @@ class GenerateTest(unittest.TestCase):
         kdh = {(p["date"], p["name"]) for p in data["public"] if p["states"] == "*" or "KDH" in p["states"]}
         self.assertIn(("2026-02-01", "大宝森节"), kdh)  # add 生效
         self.assertNotIn(("2026-05-03", "劳动节补假"), kdh)  # remove 生效
+        added = next(p for p in data["public"] if (p["date"], p["name"]) == ("2027-06-08", "伊斯兰新年补假"))
+        self.assertNotIn("KTN", added["states"])  # 只补给星期日休息的州
         self.assertTrue(any(s["group"] == "A" for s in data["school"]))
 
 

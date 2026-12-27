@@ -54,6 +54,37 @@
    "states": [
     "SGR"
    ]
+  },
+  {
+   "date": "2027-06-01",
+   "name": "丰收节补假",
+   "local": "Pesta Kaamatan (ganti)",
+   "states": [
+    "LBN",
+    "SBH"
+   ],
+   "_为什么": "5 月 30 日是星期日，31 日也是假期，顺延到星期二；库没有算"
+  },
+  {
+   "date": "2027-06-08",
+   "name": "伊斯兰新年补假",
+   "local": "Awal Muharram (ganti)",
+   "states": [
+    "JHR",
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "SWK"
+   ],
+   "_为什么": "6 月 6 日是星期日，7 日是最高元首诞辰，顺延到星期二；库没有算"
   }
  ],
  "remove": [
