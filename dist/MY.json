@@ -2329,6 +2329,6 @@
    "group": "B"
   }
  ],
- "source": "vacanza/holidays 0.110 + data/manual.json",
- "generated": "2026-12-28"
+ "source": "vacanza/holidays 0.111 + data/manual.json",
+ "generated": "2026-12-27"
 }
