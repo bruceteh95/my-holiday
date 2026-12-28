@@ -606,10 +606,9 @@
   {
    "date": "2026-02-02",
    "name": "大宝森节补假",
-   "local": "Thaipusam (ganti)",
+   "local": "Cuti Hari Thaipusam",
    "states": [
     "JHR",
-    "KDH",
     "KUL",
     "NSN",
     "PJY",
@@ -802,6 +801,14 @@
    "name": "劳动节",
    "local": "Hari Pekerja",
    "states": "*"
+  },
+  {
+   "date": "2026-05-03",
+   "name": "劳动节补假",
+   "local": "Cuti Hari Pekerja",
+   "states": [
+    "KDH"
+   ]
   },
   {
    "date": "2026-05-17",
@@ -1117,6 +1124,14 @@
    "name": "圣诞节",
    "local": "Hari Krismas",
    "states": "*"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "圣诞节补假",
+   "local": "Cuti Hari Krismas",
+   "states": [
+    "KDH"
+   ]
   },
   {
    "date": "2027-01-01",
@@ -2330,5 +2345,5 @@
   }
  ],
  "source": "vacanza/holidays 0.111 + data/manual.json",
- "generated": "2026-12-27"
+ "generated": "2026-12-29"
 }
