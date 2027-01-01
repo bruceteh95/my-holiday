@@ -3,10 +3,10 @@
  "name": "马来西亚",
  "version": 1,
  "years": [
-  2025,
   2026,
   2027,
-  2028
+  2028,
+  2029
  ],
  "states": {
   "JHR": "柔佛",
@@ -32,507 +32,6 @@
   "TRG"
  ],
  "public": [
-  {
-   "date": "2025-01-01",
-   "name": "元旦",
-   "local": "Tahun Baharu",
-   "states": [
-    "KUL",
-    "LBN",
-    "MLK",
-    "NSN",
-    "PHG",
-    "PJY",
-    "PNG",
-    "PRK",
-    "SBH",
-    "SGR",
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-01-14",
-   "name": "森美兰州元首诞辰",
-   "local": "Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan",
-   "states": [
-    "NSN"
-   ]
-  },
-  {
-   "date": "2025-01-27",
-   "name": "登霄节",
-   "local": "Israk dan Mikraj",
-   "states": [
-    "KDH",
-    "NSN",
-    "PLS",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-01-29",
-   "name": "农历新年",
-   "local": "Tahun Baharu Cina",
-   "states": "*"
-  },
-  {
-   "date": "2025-01-30",
-   "name": "农历新年第二天",
-   "local": "Tahun Baharu Cina (Hari Kedua)",
-   "states": "*"
-  },
-  {
-   "date": "2025-02-01",
-   "name": "联邦直辖区日",
-   "local": "Hari Wilayah Persekutuan",
-   "states": [
-    "KUL",
-    "LBN",
-    "PJY"
-   ]
-  },
-  {
-   "date": "2025-02-11",
-   "name": "大宝森节",
-   "local": "Hari Thaipusam",
-   "states": [
-    "JHR",
-    "KUL",
-    "NSN",
-    "PJY",
-    "PNG",
-    "PRK",
-    "SGR"
-   ]
-  },
-  {
-   "date": "2025-02-20",
-   "name": "马六甲独立宣言日",
-   "local": "Hari Pengisytiharan Tarikh Kemerdekaan",
-   "states": [
-    "MLK"
-   ]
-  },
-  {
-   "date": "2025-03-02",
-   "name": "斋戒月首日",
-   "local": "Awal Ramadan",
-   "states": [
-    "JHR",
-    "KDH"
-   ]
-  },
-  {
-   "date": "2025-03-03",
-   "name": "斋戒月首日补假",
-   "local": "Cuti Awal Ramadan",
-   "states": [
-    "JHR"
-   ]
-  },
-  {
-   "date": "2025-03-04",
-   "name": "登嘉楼苏丹登基纪念日",
-   "local": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
-   "states": [
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-03-18",
-   "name": "可兰经降世日",
-   "local": "Hari Nuzul Al-Quran",
-   "states": [
-    "KTN",
-    "KUL",
-    "LBN",
-    "PHG",
-    "PJY",
-    "PLS",
-    "PNG",
-    "PRK",
-    "SGR",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-03-23",
-   "name": "柔佛苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Johor",
-   "states": [
-    "JHR"
-   ]
-  },
-  {
-   "date": "2025-03-30",
-   "name": "沙巴州元首诞辰",
-   "local": "Hari Jadi Yang di-Pertua Negeri Sabah",
-   "states": [
-    "SBH"
-   ]
-  },
-  {
-   "date": "2025-03-31",
-   "name": "开斋节",
-   "local": "Hari Raya Puasa",
-   "states": "*"
-  },
-  {
-   "date": "2025-04-01",
-   "name": "开斋节第二天",
-   "local": "Hari Raya Puasa (Hari Kedua)",
-   "states": "*"
-  },
-  {
-   "date": "2025-04-02",
-   "name": "开斋节第三天",
-   "local": "Hari Raya Puasa (Hari Ketiga)",
-   "states": [
-    "MLK"
-   ]
-  },
-  {
-   "date": "2025-04-18",
-   "name": "耶稣受难日",
-   "local": "Good Friday",
-   "states": [
-    "SBH",
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-04-26",
-   "name": "登嘉楼苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Terengganu",
-   "states": [
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-04-27",
-   "name": "登嘉楼苏丹诞辰补假",
-   "local": "Cuti Hari Keputeraan Sultan Terengganu",
-   "states": [
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-05-01",
-   "name": "劳动节",
-   "local": "Hari Pekerja",
-   "states": "*"
-  },
-  {
-   "date": "2025-05-12",
-   "name": "卫塞节",
-   "local": "Hari Wesak",
-   "states": "*"
-  },
-  {
-   "date": "2025-05-17",
-   "name": "玻璃市州王诞辰",
-   "local": "Hari Ulang Tahun Keputeraan Raja Perlis",
-   "states": [
-    "PLS"
-   ]
-  },
-  {
-   "date": "2025-05-22",
-   "name": "彭亨州纪念日",
-   "local": "Hari Hol Sultan Pahang",
-   "states": [
-    "PHG"
-   ]
-  },
-  {
-   "date": "2025-05-30",
-   "name": "丰收节",
-   "local": "Pesta Kaamatan",
-   "states": [
-    "LBN",
-    "SBH"
-   ]
-  },
-  {
-   "date": "2025-05-31",
-   "name": "丰收节",
-   "local": "Pesta Kaamatan",
-   "states": [
-    "LBN",
-    "SBH"
-   ]
-  },
-  {
-   "date": "2025-06-01",
-   "name": "达雅丰收节",
-   "local": "Perayaan Hari Gawai Dayak",
-   "states": [
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-06-02",
-   "name": "最高元首诞辰",
-   "local": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong",
-   "states": "*"
-  },
-  {
-   "date": "2025-06-02",
-   "name": "达雅丰收节",
-   "local": "Perayaan Hari Gawai Dayak",
-   "states": [
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-06-03",
-   "name": "达雅丰收节补假",
-   "local": "Cuti Perayaan Hari Gawai Dayak",
-   "states": [
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-06-06",
-   "name": "阿拉法日",
-   "local": "Hari Arafah",
-   "states": [
-    "KTN",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-06-07",
-   "name": "哈芝节",
-   "local": "Hari Raya Qurban",
-   "states": "*"
-  },
-  {
-   "date": "2025-06-08",
-   "name": "哈芝节第二天",
-   "local": "Hari Raya Qurban (Hari Kedua)",
-   "states": [
-    "KDH",
-    "KTN",
-    "PLS",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-06-09",
-   "name": "哈芝节第二天补假",
-   "local": "Cuti Hari Raya Qurban (Hari Kedua)",
-   "states": [
-    "PLS"
-   ]
-  },
-  {
-   "date": "2025-06-09",
-   "name": "哈芝节补假",
-   "local": "Cuti Hari Raya Qurban",
-   "states": [
-    "KTN",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-06-15",
-   "name": "吉打苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Kedah",
-   "states": [
-    "KDH"
-   ]
-  },
-  {
-   "date": "2025-06-27",
-   "name": "伊斯兰新年",
-   "local": "Awal Muharam",
-   "states": "*"
-  },
-  {
-   "date": "2025-07-07",
-   "name": "乔治市世界遗产日",
-   "local": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia",
-   "states": [
-    "PNG"
-   ]
-  },
-  {
-   "date": "2025-07-12",
-   "name": "槟城州元首诞辰",
-   "local": "Hari Jadi Yang di-Pertua Negeri Pulau Pinang",
-   "states": [
-    "PNG"
-   ]
-  },
-  {
-   "date": "2025-07-22",
-   "name": "砂拉越独立日",
-   "local": "Hari Kemerdekaan Sarawak",
-   "states": [
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-07-30",
-   "name": "彭亨苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Pahang",
-   "states": [
-    "PHG"
-   ]
-  },
-  {
-   "date": "2025-07-31",
-   "name": "柔佛州纪念日",
-   "local": "Hari Hol Almarhum Sultan Iskandar",
-   "states": [
-    "JHR"
-   ]
-  },
-  {
-   "date": "2025-08-24",
-   "name": "马六甲州元首诞辰",
-   "local": "Hari Jadi Yang di-Pertua Negeri Melaka",
-   "states": [
-    "MLK"
-   ]
-  },
-  {
-   "date": "2025-08-25",
-   "name": "马六甲州元首诞辰补假",
-   "local": "Cuti Hari Jadi Yang di-Pertua Negeri Melaka",
-   "states": [
-    "MLK"
-   ]
-  },
-  {
-   "date": "2025-08-31",
-   "name": "国庆日",
-   "local": "Hari Kebangsaan",
-   "states": "*"
-  },
-  {
-   "date": "2025-09-01",
-   "name": "国庆日补假",
-   "local": "Cuti Hari Kebangsaan",
-   "states": [
-    "JHR",
-    "KUL",
-    "LBN",
-    "MLK",
-    "NSN",
-    "PHG",
-    "PJY",
-    "PLS",
-    "PNG",
-    "PRK",
-    "SBH",
-    "SGR",
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-09-05",
-   "name": "先知穆罕默德诞辰",
-   "local": "Hari Keputeraan Nabi Muhammad S.A.W.",
-   "states": "*"
-  },
-  {
-   "date": "2025-09-07",
-   "name": "先知穆罕默德诞辰补假",
-   "local": "Cuti Hari Keputeraan Nabi Muhammad S.A.W.",
-   "states": [
-    "KDH"
-   ]
-  },
-  {
-   "date": "2025-09-15",
-   "name": "特别假期",
-   "local": "Cuti Peristiwa",
-   "states": "*"
-  },
-  {
-   "date": "2025-09-16",
-   "name": "马来西亚日",
-   "local": "Hari Malaysia",
-   "states": "*"
-  },
-  {
-   "date": "2025-09-29",
-   "name": "吉兰丹苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Kelantan",
-   "states": [
-    "KTN"
-   ]
-  },
-  {
-   "date": "2025-09-30",
-   "name": "吉兰丹苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Kelantan",
-   "states": [
-    "KTN"
-   ]
-  },
-  {
-   "date": "2025-10-11",
-   "name": "砂拉越州元首诞辰",
-   "local": "Hari Jadi Yang di-Pertua Negeri Sarawak",
-   "states": [
-    "SWK"
-   ]
-  },
-  {
-   "date": "2025-10-20",
-   "name": "屠妖节",
-   "local": "Hari Deepavali",
-   "states": [
-    "JHR",
-    "KDH",
-    "KTN",
-    "KUL",
-    "LBN",
-    "MLK",
-    "NSN",
-    "PHG",
-    "PJY",
-    "PLS",
-    "PNG",
-    "PRK",
-    "SBH",
-    "SGR",
-    "TRG"
-   ]
-  },
-  {
-   "date": "2025-11-07",
-   "name": "霹雳苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Perak",
-   "states": [
-    "PRK"
-   ]
-  },
-  {
-   "date": "2025-12-11",
-   "name": "雪兰莪苏丹诞辰",
-   "local": "Hari Keputeraan Sultan Selangor",
-   "states": [
-    "SGR"
-   ]
-  },
-  {
-   "date": "2025-12-24",
-   "name": "平安夜",
-   "local": "Krismas (Eve)",
-   "states": [
-    "SBH"
-   ]
-  },
-  {
-   "date": "2025-12-25",
-   "name": "圣诞节",
-   "local": "Hari Krismas",
-   "states": "*"
-  },
   {
    "date": "2026-01-01",
    "name": "元旦",
@@ -2228,6 +1727,513 @@
    "name": "圣诞节",
    "local": "Hari Krismas",
    "states": "*"
+  },
+  {
+   "date": "2029-01-01",
+   "name": "元旦",
+   "local": "Tahun Baharu",
+   "states": [
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-01-14",
+   "name": "森美兰州元首诞辰",
+   "local": "Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan",
+   "states": [
+    "NSN"
+   ]
+  },
+  {
+   "date": "2029-01-15",
+   "name": "森美兰州元首诞辰补假",
+   "local": "Cuti Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan",
+   "states": [
+    "NSN"
+   ]
+  },
+  {
+   "date": "2029-01-16",
+   "name": "斋戒月首日（预估）",
+   "local": "Awal Ramadan (anggaran)",
+   "states": [
+    "JHR",
+    "KDH"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-01-29",
+   "name": "大宝森节",
+   "local": "Hari Thaipusam",
+   "states": [
+    "JHR",
+    "KUL",
+    "NSN",
+    "PJY",
+    "PNG",
+    "PRK",
+    "SGR"
+   ]
+  },
+  {
+   "date": "2029-02-01",
+   "name": "可兰经降世日（预估）",
+   "local": "Hari Nuzul Al-Quran (anggaran)",
+   "states": [
+    "KTN",
+    "KUL",
+    "LBN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SGR",
+    "TRG"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-02-01",
+   "name": "联邦直辖区日",
+   "local": "Hari Wilayah Persekutuan",
+   "states": [
+    "KUL",
+    "LBN",
+    "PJY"
+   ]
+  },
+  {
+   "date": "2029-02-13",
+   "name": "农历新年（预估）",
+   "local": "Tahun Baharu Cina (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-02-14",
+   "name": "农历新年第二天（预估）",
+   "local": "Tahun Baharu Cina (Hari Kedua) (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-02-15",
+   "name": "开斋节（预估）",
+   "local": "Hari Raya Puasa (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-02-16",
+   "name": "开斋节第二天（预估）",
+   "local": "Hari Raya Puasa (Hari Kedua) (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-02-17",
+   "name": "开斋节第三天（预估）",
+   "local": "Hari Raya Puasa (Hari Ketiga) (anggaran)",
+   "states": [
+    "MLK"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-02-18",
+   "name": "开斋节第二天补假（预估）",
+   "local": "Cuti Hari Raya Puasa (Hari Kedua) (anggaran)",
+   "states": [
+    "KDH"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-02-20",
+   "name": "马六甲独立宣言日",
+   "local": "Hari Pengisytiharan Tarikh Kemerdekaan",
+   "states": [
+    "MLK"
+   ]
+  },
+  {
+   "date": "2029-03-04",
+   "name": "登嘉楼苏丹登基纪念日",
+   "local": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
+   "states": [
+    "TRG"
+   ]
+  },
+  {
+   "date": "2029-03-23",
+   "name": "柔佛苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Johor",
+   "states": [
+    "JHR"
+   ]
+  },
+  {
+   "date": "2029-03-30",
+   "name": "沙巴州元首诞辰",
+   "local": "Hari Jadi Yang di-Pertua Negeri Sabah",
+   "states": [
+    "SBH"
+   ]
+  },
+  {
+   "date": "2029-03-30",
+   "name": "耶稣受难日",
+   "local": "Good Friday",
+   "states": [
+    "SBH",
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-04-24",
+   "name": "阿拉法日（预估）",
+   "local": "Hari Arafah (anggaran)",
+   "states": [
+    "KTN",
+    "TRG"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-04-25",
+   "name": "哈芝节（预估）",
+   "local": "Hari Raya Qurban (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-04-26",
+   "name": "哈芝节第二天（预估）",
+   "local": "Hari Raya Qurban (Hari Kedua) (anggaran)",
+   "states": [
+    "KDH",
+    "KTN",
+    "PLS",
+    "TRG"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-04-26",
+   "name": "登嘉楼苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Terengganu",
+   "states": [
+    "TRG"
+   ]
+  },
+  {
+   "date": "2029-05-01",
+   "name": "劳动节",
+   "local": "Hari Pekerja",
+   "states": "*"
+  },
+  {
+   "date": "2029-05-15",
+   "name": "伊斯兰新年（预估）",
+   "local": "Awal Muharam (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-05-17",
+   "name": "玻璃市州王诞辰",
+   "local": "Hari Ulang Tahun Keputeraan Raja Perlis",
+   "states": [
+    "PLS"
+   ]
+  },
+  {
+   "date": "2029-05-22",
+   "name": "彭亨州纪念日",
+   "local": "Hari Hol Sultan Pahang",
+   "states": [
+    "PHG"
+   ]
+  },
+  {
+   "date": "2029-05-27",
+   "name": "卫塞节（预估）",
+   "local": "Hari Wesak (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-05-28",
+   "name": "卫塞节补假（预估）",
+   "local": "Cuti Hari Wesak (anggaran)",
+   "states": [
+    "JHR",
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "SWK"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-05-30",
+   "name": "丰收节",
+   "local": "Pesta Kaamatan",
+   "states": [
+    "LBN",
+    "SBH"
+   ]
+  },
+  {
+   "date": "2029-05-31",
+   "name": "丰收节",
+   "local": "Pesta Kaamatan",
+   "states": [
+    "LBN",
+    "SBH"
+   ]
+  },
+  {
+   "date": "2029-06-01",
+   "name": "达雅丰收节",
+   "local": "Perayaan Hari Gawai Dayak",
+   "states": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-06-02",
+   "name": "达雅丰收节",
+   "local": "Perayaan Hari Gawai Dayak",
+   "states": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-06-04",
+   "name": "最高元首诞辰",
+   "local": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong",
+   "states": "*"
+  },
+  {
+   "date": "2029-06-17",
+   "name": "吉打苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Kedah",
+   "states": [
+    "KDH"
+   ]
+  },
+  {
+   "date": "2029-06-18",
+   "name": "柔佛州纪念日（预估）",
+   "local": "Hari Hol Almarhum Sultan Iskandar (anggaran)",
+   "states": [
+    "JHR"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-07-07",
+   "name": "乔治市世界遗产日",
+   "local": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia",
+   "states": [
+    "PNG"
+   ]
+  },
+  {
+   "date": "2029-07-14",
+   "name": "槟城州元首诞辰",
+   "local": "Hari Jadi Yang di-Pertua Negeri Pulau Pinang",
+   "states": [
+    "PNG"
+   ]
+  },
+  {
+   "date": "2029-07-22",
+   "name": "砂拉越独立日",
+   "local": "Hari Kemerdekaan Sarawak",
+   "states": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-07-23",
+   "name": "砂拉越独立日补假",
+   "local": "Cuti Hari Kemerdekaan Sarawak",
+   "states": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-07-24",
+   "name": "先知穆罕默德诞辰（预估）",
+   "local": "Hari Keputeraan Nabi Muhammad S.A.W. (anggaran)",
+   "states": "*",
+   "estimated": true
+  },
+  {
+   "date": "2029-07-30",
+   "name": "彭亨苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Pahang",
+   "states": [
+    "PHG"
+   ]
+  },
+  {
+   "date": "2029-08-24",
+   "name": "马六甲州元首诞辰",
+   "local": "Hari Jadi Yang di-Pertua Negeri Melaka",
+   "states": [
+    "MLK"
+   ]
+  },
+  {
+   "date": "2029-08-31",
+   "name": "国庆日",
+   "local": "Hari Kebangsaan",
+   "states": "*"
+  },
+  {
+   "date": "2029-09-02",
+   "name": "国庆日补假",
+   "local": "Cuti Hari Kebangsaan",
+   "states": [
+    "KDH"
+   ]
+  },
+  {
+   "date": "2029-09-16",
+   "name": "马来西亚日",
+   "local": "Hari Malaysia",
+   "states": "*"
+  },
+  {
+   "date": "2029-09-17",
+   "name": "马来西亚日补假",
+   "local": "Cuti Hari Malaysia",
+   "states": [
+    "JHR",
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-09-29",
+   "name": "吉兰丹苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Kelantan",
+   "states": [
+    "KTN"
+   ]
+  },
+  {
+   "date": "2029-09-30",
+   "name": "吉兰丹苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Kelantan",
+   "states": [
+    "KTN"
+   ]
+  },
+  {
+   "date": "2029-10-13",
+   "name": "砂拉越州元首诞辰",
+   "local": "Hari Jadi Yang di-Pertua Negeri Sarawak",
+   "states": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2029-11-02",
+   "name": "霹雳苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Perak",
+   "states": [
+    "PRK"
+   ]
+  },
+  {
+   "date": "2029-11-05",
+   "name": "屠妖节",
+   "local": "Hari Deepavali",
+   "states": [
+    "JHR",
+    "KDH",
+    "KTN",
+    "KUL",
+    "LBN",
+    "MLK",
+    "NSN",
+    "PHG",
+    "PJY",
+    "PLS",
+    "PNG",
+    "PRK",
+    "SBH",
+    "SGR",
+    "TRG"
+   ]
+  },
+  {
+   "date": "2029-12-04",
+   "name": "登霄节（预估）",
+   "local": "Israk dan Mikraj (anggaran)",
+   "states": [
+    "KDH",
+    "NSN",
+    "PLS",
+    "TRG"
+   ],
+   "estimated": true
+  },
+  {
+   "date": "2029-12-11",
+   "name": "雪兰莪苏丹诞辰",
+   "local": "Hari Keputeraan Sultan Selangor",
+   "states": [
+    "SGR"
+   ]
+  },
+  {
+   "date": "2029-12-24",
+   "name": "平安夜",
+   "local": "Krismas (Eve)",
+   "states": [
+    "SBH"
+   ]
+  },
+  {
+   "date": "2029-12-25",
+   "name": "圣诞节",
+   "local": "Hari Krismas",
+   "states": "*"
   }
  ],
  "school": [
@@ -2345,5 +2351,5 @@
   }
  ],
  "source": "vacanza/holidays 0.111 + data/manual.json",
- "generated": "2026-12-29"
+ "generated": "2027-01-01"
 }
